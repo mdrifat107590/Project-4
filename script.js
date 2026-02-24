@@ -96,14 +96,14 @@ function renderJobs() {
     if (filtered.length === 0) {
         document.getElementById("emptyMessage").classList.remove("hidden");
     } else {
-        document.getElementById("emptyMessage ").classList.add("hidden");
+        document.getElementById("emptyMessage").classList.add("hidden");
     }
 
     filtered.forEach(job => {
-        const card = document.createElement("div ");
+        const card = document.createElement("div");
         card.className = "bg-white p-4 rounded-xl shadow-md";
 
-card.innerHTML = `
+        card.innerHTML = `
 <div class="flex justify-between items-start gap-4">
 
     <!-- Left Content -->
