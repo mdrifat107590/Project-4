@@ -15,7 +15,7 @@ const jobs = [
         position: "WebFlow Agency", 
         location: "Los Angeles, CA", 
         type: "Part-time", 
-        salary: "$80,000 - $120,000", 
+        salary: "$80,000 - $120,000" , 
         description: "Create stunning web experiences for high-profile clients. Must have portfolio and experience with modern web design trends.", 
         status: null 
     },
