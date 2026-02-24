@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerTrack Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+        <section class="p-4 md:p-6 bg-white shadow-md">
+        <h1 class="text-2xl md:text-3xl font-bold mb-4 text-center md:text-left">
+            CareerTrack Dashboard
+        </h1>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+            <div class="bg-blue-500 text-white p-4 rounded-xl text-center">
+                <h2>Total Jobs</h2>
+                <p id="totalCount" class="text-2xl font-bold">8</p>
+            </div>
+
+            <div class="bg-green-500 text-white p-4 rounded-xl text-center">
+                <h2>Interview</h2>
+                <p id="interviewCount" class="text-2xl font-bold">0</p>
+            </div>
+
+            <div class="bg-red-500 text-white p-4 rounded-xl text-center">
+                <h2>Rejected</h2>
+                <p id="rejectedCount" class="text-2xl font-bold">0</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="p-4 md:p-6">
+
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-2 mb-4">
+            <h2 class="text-xl md:text-2xl font-bold">Available Jobs</h2>
+            <span id="tabCount" class="font-semibold text-gray-600">8 Jobs</span>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-6">
+            <button onclick="showTab('all', this)"
+                class="tab-btn active-tab px-4 py-2 rounded-lg bg-blue-500 text-white transition">
+                All
+            </button>
+
+            <button onclick="showTab('interview', this)" class="tab-btn px-4 py-2 rounded-lg bg-gray-200 transition">
+                Interview
+            </button>
+
+            <button onclick="showTab('rejected', this)" class="tab-btn px-4 py-2 rounded-lg bg-gray-200 transition">
+                Rejected
+            </button>
+        </div>
+
+        <div id="jobContainer" class="grid grid-cols-1 gap-4">
+        </div>
+
+
+        <div id="emptyMessage" class="hidden text-center mt-10">
+            <div class="text-6xl">
+                <img class="mx-auto w-24 h-24" src="./assets/jobs.png" alt="No Jobs">
+            </div>
+            <h3 class="text-xl font-bold mt-4">No jobs Available</h3>
+            <p class="text-gray-500">Jobs will appear here when you update status.</p>
+        </div>
+
+    </section>
+
+    <script src="script.js "></script>
+</body>
+
+</html>
